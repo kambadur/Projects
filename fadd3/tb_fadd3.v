@@ -18,7 +18,7 @@ fadd3 uut(
 
 //Initialize
 initial begin
-    $dumpfile("tb_fadd3:v");
+    $dumpfile("tb_fadd3:vcd");
     $dumpvars(0, tb_fadd3);
 
     #25 a = 7;
