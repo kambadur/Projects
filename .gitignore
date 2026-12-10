@@ -1,1 +1,51 @@
-git rm -r --cached Hunter-Adams-RP2040-Demos
+# =====================================================================
+#  Build artifacts & generated files — do NOT commit these.
+#  NOTE: .gitignore does NOT support inline '#' comments; every pattern
+#  must be on its own line with no trailing text.
+# =====================================================================
+
+# --- Vivado: generated project directories ---------------------------
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.tmp/
+.Xil/
+
+# --- Vitis / SDK: build trees & compiled objects ----------------------
+*_ide/
+platform*/
+*_bsp/
+libsrc/
+CMakeFiles/
+build_configs/
+*.o
+*.obj
+*.a
+
+# --- Bitstreams & boot images (regenerable from .xpr) -----------------
+*.bit
+*.bin
+
+# --- Simulation waveforms / logs --------------------------------------
+*.vcd
+*.wdb
+
+# --- nRF / Segger Embedded Studio build output ------------------------
+Output/
+
+# --- KiCad ------------------------------------------------------------
+fp-info-cache
+
+# --- OS / editor noise -------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# --- More generated files (final pass) --------------------------------
+*.xsa
+ps7_init.c
+ps7_init_gpl.c
+ps7_init.html
+build/
